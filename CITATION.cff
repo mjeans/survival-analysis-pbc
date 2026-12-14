@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the software if you reuse this analysis. Credit the original PBC data separately."
+title: "Transplant-free survival in the Mayo PBC trial: Kaplan-Meier, Cox and competing risks in R"
+type: software
+authors:
+  - family-names: Jeans
+    given-names: Matthew
+    orcid: "https://orcid.org/0000-0002-1140-3185"
+repository-code: "https://github.com/mjeans/survival-analysis-pbc"
+license: MIT
+keywords:
+  - survival analysis
+  - biostatistics
+  - epidemiology
+  - competing risks
+  - R
