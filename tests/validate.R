@@ -177,7 +177,8 @@ stopifnot(setequal(names(a$models), names(formulas)),
           setequal(names(a$ph), names(formulas)))
 for (name in names(formulas)) {
   fit <- a$models[[name]]
-  expected <- coxph(formulas[[name]], data = model_data, ties = fit$method, x = TRUE)
+  stopifnot(identical(fit$method, "efron"))
+  expected <- coxph(formulas[[name]], data = model_data, ties = "efron", x = TRUE)
   check(paste(name, "Cox outcome, coefficient direction, covariance, and Wald CI"), {
     stopifnot(inherits(fit, "coxph"), fit$n == nrow(d),
               identical(names(coef(fit)), names(coef(expected))))
@@ -189,7 +190,7 @@ for (name in names(formulas)) {
     close_to(summary(fit)$conf.int["active", c("exp(coef)", "lower .95", "upper .95")],
              exp(c(b, b - qnorm(.975) * se, b + qnorm(.975) * se)))
     flipped <- model_data; flipped$active <- 1 - flipped$active
-    reverse_fit <- coxph(formulas[[name]], data = flipped, ties = fit$method)
+    reverse_fit <- coxph(formulas[[name]], data = flipped, ties = "efron")
     close_to(exp(coef(fit)["active"]), 1 / exp(coef(reverse_fit)["active"]))
   })
   check(paste(name, "PH diagnostics correspond to the fitted endpoint and model"), {
