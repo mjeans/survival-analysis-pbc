@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="title desc">
+<title id="title">Hazard ratios by endpoint and adjustment</title>
+<desc id="desc">All three treatment confidence intervals span one. Baseline covariates are shown in the adjusted composite model.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="41" fill="#00756E" font-size="16" font-weight="700" text-anchor="start">02   /   COX REGRESSION</text>
+<text x="42" y="82" fill="#142F47" font-size="32" font-weight="700" text-anchor="start">Hazard ratios over the full follow-up</text>
+<text x="1050" y="82" fill="#496276" font-size="19" font-weight="700" text-anchor="end">HR  (95% CI)</text>
+<text x="1058" y="41" fill="#496276" font-size="16" font-weight="700" text-anchor="end">MAYO PBC TRIAL</text>
+<line x1="419.40" y1="141.00" x2="419.40" y2="454.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="526.27" y1="141.00" x2="526.27" y2="454.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="633.13" y1="141.00" x2="633.13" y2="454.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="740.00" y1="141.00" x2="740.00" y2="454.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="419.40" y1="501.00" x2="419.40" y2="564.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="526.27" y1="501.00" x2="526.27" y2="564.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="633.13" y1="501.00" x2="633.13" y2="564.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="740.00" y1="501.00" x2="740.00" y2="564.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="633.13" y1="141.00" x2="633.13" y2="454.00" stroke="#496276" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="633.13" y1="501.00" x2="633.13" y2="564.00" stroke="#496276" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="42" y="126" fill="#00756E" font-size="16" font-weight="700" text-anchor="start">DEATH OR TRANSPLANT    /    UNADJUSTED</text>
+<text x="42" y="224" fill="#00756E" font-size="16" font-weight="700" text-anchor="start">DEATH OR TRANSPLANT    /    ADJUSTED</text>
+<text x="42" y="486" fill="#00756E" font-size="16" font-weight="700" text-anchor="start">DEATH BEFORE TRANSPLANT    /    CAUSE-SPECIFIC, UNADJUSTED</text>
+<line x1="42.00" y1="194.00" x2="1058.00" y2="194.00" stroke="#DAE4E9" stroke-width="1"/>
+<line x1="42.00" y1="454.00" x2="1058.00" y2="454.00" stroke="#DAE4E9" stroke-width="1"/>
+<text x="42" y="177" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">D-penicillamine vs placebo</text>
+<text x="42" y="275" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">D-penicillamine vs placebo</text>
+<text x="42" y="328" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">Age, per 10 years</text>
+<text x="42" y="381" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">Bilirubin, per doubling</text>
+<text x="42" y="434" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">Albumin, per 1 g/dL</text>
+<text x="42" y="537" fill="#142F47" font-size="20" font-weight="400" text-anchor="start">D-penicillamine vs placebo</text>
+<line x1="591.65" y1="170.00" x2="692.53" y2="170.00" stroke="#00756E" stroke-width="3.5"/>
+<line x1="569.94" y1="268.00" x2="673.74" y2="268.00" stroke="#00756E" stroke-width="3.5"/>
+<line x1="643.62" y1="321.00" x2="692.32" y2="321.00" stroke="#405C80" stroke-width="3.5"/>
+<line x1="717.77" y1="374.00" x2="755.24" y2="374.00" stroke="#405C80" stroke-width="3.5"/>
+<line x1="405.24" y1="427.00" x2="533.61" y2="427.00" stroke="#405C80" stroke-width="3.5"/>
+<line x1="587.82" y1="530.00" x2="696.10" y2="530.00" stroke="#00756E" stroke-width="3.5"/>
+<line x1="591.65" y1="163.00" x2="591.65" y2="177.00" stroke="#00756E" stroke-width="2"/>
+<line x1="569.94" y1="261.00" x2="569.94" y2="275.00" stroke="#00756E" stroke-width="2"/>
+<line x1="643.62" y1="314.00" x2="643.62" y2="328.00" stroke="#405C80" stroke-width="2"/>
+<line x1="717.77" y1="367.00" x2="717.77" y2="381.00" stroke="#405C80" stroke-width="2"/>
+<line x1="405.24" y1="420.00" x2="405.24" y2="434.00" stroke="#405C80" stroke-width="2"/>
+<line x1="587.82" y1="523.00" x2="587.82" y2="537.00" stroke="#00756E" stroke-width="2"/>
+<line x1="692.53" y1="163.00" x2="692.53" y2="177.00" stroke="#00756E" stroke-width="2"/>
+<line x1="673.74" y1="261.00" x2="673.74" y2="275.00" stroke="#00756E" stroke-width="2"/>
+<line x1="692.32" y1="314.00" x2="692.32" y2="328.00" stroke="#405C80" stroke-width="2"/>
+<line x1="755.24" y1="367.00" x2="755.24" y2="381.00" stroke="#405C80" stroke-width="2"/>
+<line x1="533.61" y1="420.00" x2="533.61" y2="434.00" stroke="#405C80" stroke-width="2"/>
+<line x1="696.10" y1="523.00" x2="696.10" y2="537.00" stroke="#00756E" stroke-width="2"/>
+<circle cx="642.09" cy="170" r="8" fill="#00756E"/>
+<circle cx="621.84" cy="268" r="8" fill="#00756E"/>
+<circle cx="667.97" cy="321" r="8" fill="#405C80"/>
+<circle cx="736.50" cy="374" r="8" fill="#405C80"/>
+<circle cx="469.42" cy="427" r="8" fill="#405C80"/>
+<circle cx="641.96" cy="530" r="8" fill="#00756E"/>
+<text x="1050" y="177" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">1.06  (0.76 to 1.47)</text>
+<text x="1050" y="275" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">0.93  (0.66 to 1.30)</text>
+<text x="1050" y="328" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">1.25  (1.07 to 1.47)</text>
+<text x="1050" y="381" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">1.96  (1.73 to 2.21)</text>
+<text x="1050" y="434" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">0.35  (0.23 to 0.52)</text>
+<text x="1050" y="537" fill="#142F47" font-size="20" font-weight="700" text-anchor="end">1.06  (0.75 to 1.50)</text>
+<text x="419.403" y="582" fill="#496276" font-size="18" font-weight="400" text-anchor="middle">0.25</text>
+<text x="526.269" y="582" fill="#496276" font-size="18" font-weight="400" text-anchor="middle">0.5</text>
+<text x="633.134" y="582" fill="#496276" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<text x="740" y="582" fill="#496276" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<text x="42" y="582" fill="#496276" font-size="18" font-weight="400" text-anchor="start">Hazard ratio (log scale)</text>
+<line x1="42.00" y1="604.00" x2="1058.00" y2="604.00" stroke="#DAE4E9" stroke-width="1"/>
+<text x="42" y="637" fill="#496276" font-size="18" font-weight="400" text-anchor="start">The dashed line marks equal hazards. Baseline associations are not treatment effects.</text>
+</g>
+</svg>
