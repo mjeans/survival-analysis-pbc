@@ -41,7 +41,9 @@ Rscript --vanilla tests/validate.R
 Rscript --vanilla run.R --check
 ~~~
 
-The first command independently reconstructs risk sets, survival curves, cumulative incidence, restricted means and their standard errors. The second rebuilds both figures and the report in memory and compares them with the published files. To regenerate the files, run `Rscript --vanilla run.R` without `--check`.
+The first command independently reconstructs risk sets, survival curves, cumulative incidence, restricted means and their standard errors. It also checks each Cox fit against an explicit Efron-ties refit. The second rebuilds both figures and the report in memory and compares them with the published files. To regenerate the files, run `Rscript --vanilla run.R` without `--check`.
+
+[Continuous validation](.github/workflows/validate.yml) runs both commands on the frozen Windows reference (R 4.6.2 with its bundled survival 3.8-12 and Matrix 1.7-6) and the current R release on Linux. The first checks reproducibility; the second detects compatibility changes.
 
 [Review the checks on GitHub Actions](https://github.com/mjeans/survival-analysis-pbc/actions/workflows/validate.yml) · [Cite this project](CITATION.cff) · [MIT license](LICENSE)
 
